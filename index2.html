@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanjong Ndandem Bright | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 48px 0; }
+    header {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    .subtitle { color: var(--accent); font-size: 1.05rem; font-weight: 500; margin-bottom: 14px; }
+    .bio { color: var(--muted); max-width: 680px; margin-bottom: 20px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 6px;
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      transition: border-color 0.2s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
+    .btn-primary:hover { opacity: 0.9; color: #0f172a; }
+    h2 { font-size: 1.4rem; margin-bottom: 20px; color: var(--text); }
+    .section { margin-bottom: 44px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--accent); }
+    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #0f172a;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tanjong Ndandem Bright</h1>
+      <div class="subtitle">B.E. Electronics &amp; Communication Engineering · KPRIET</div>
+      <p class="bio">
+        First-year engineering student at KPR Institute of Engineering and Technology (India) with a background in Computer Engineering &amp; Networking from the University of Buea. Aspiring wireless &amp; telecommunications engineer focused on IoT systems and future 6G/7G infrastructure.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="mailto:tanjongndandem@gmail.com">Email Me</a>
+        <a class="btn" href="https://wa.me/237679343390" target="_blank">WhatsApp</a>
+        <a class="btn" href="https://github.com/tanjong19" target="_blank">GitHub</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Projects &amp; Initiatives</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>IoT Smart Water Management System</h3>
+          <p>Wireless water monitoring and automated control prototype using microcontrollers, ultrasonic sensors, solenoid valves, Blynk dashboards, and Firebase.</p>
+          <div class="tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Blynk</span>
+            <span class="tag">Firebase</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Currency Converter (Team Project)</h3>
+          <p>Collaborative programming project built with classmates via GitHub focusing on clean logic and version-controlled teamwork.</p>
+          <div class="tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">Collaboration</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>TNB-edits</h3>
+          <p>Independent graphic design and digital retouching brand offering studio-style portrait edits, background replacements, and custom business logos.</p>
+          <div class="tags">
+            <span class="tag">Graphic Design</span>
+            <span class="tag">Logo Design</span>
+            <span class="tag">Retouching</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>TNJ Global Pathways</h3>
+          <p>Online international study-abroad guidance and direction initiative helping students navigate educational pathways.</p>
+          <div class="tags">
+            <span class="tag">Guidance</span>
+            <span class="tag">Education</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills &amp; Certifications</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Electronics &amp; IoT</h3>
+          <div class="tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">Arduino Uno</span>
+            <span class="tag">Tinkercad</span>
+            <span class="tag">MATLAB / Simulink</span>
+            <span class="tag">Ultrasonic Sensors</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Programming &amp; Networking</h3>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">Python</span>
+            <span class="tag">HTML / CSS / JS</span>
+            <span class="tag">Cisco Packet Tracer</span>
+            <span class="tag">DBMS &amp; DSA</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Certifications &amp; Research</h3>
+          <p>Cyber Security &amp; Cloud Computing Fundamentals 1.0 · Campus Ecology Study on Micro-Habitat Fragmentation (KPRIET).</p>
+          <div class="tags">
+            <span class="tag">Cloud Computing</span>
+            <span class="tag">Cybersecurity</span>
+            <span class="tag">CCNA Prep</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Tanjong Ndandem Bright · Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
